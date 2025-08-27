@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maryam Abdi Mohamed - CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        .cv-container {
+            max-width: 800px;
+            margin: 20px auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #e91e63, #9c27b0);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+
+        .header h2 {
+            font-size: 1.3em;
+            font-weight: 300;
+            opacity: 0.9;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9em;
+        }
+
+        .main-content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 1.5em;
+            color: #e91e63;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #e91e63;
+            padding-bottom: 5px;
+        }
+
+        .objective {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #e91e63;
+            font-style: italic;
+        }
+
+        .education-item, .experience-item {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            background-color: #fafafa;
+        }
+
+        .education-item h3, .experience-item h3 {
+            color: #e91e63;
+            margin-bottom: 5px;
+        }
+
+        .education-item h4, .experience-item h4 {
+            color: #666;
+            font-weight: normal;
+            margin-bottom: 5px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .skill-category {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 3px solid #e91e63;
+        }
+
+        .skill-category h4 {
+            color: #e91e63;
+            margin-bottom: 10px;
+        }
+
+        .skill-list {
+            list-style: none;
+        }
+
+        .skill-list li {
+            padding: 5px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .skill-list li:last-child {
+            border-bottom: none;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .project-card h4 {
+            color: #e91e63;
+            margin-bottom: 10px;
+        }
+
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            margin-top: 10px;
+        }
+
+        .tech-tag {
+            background-color: #e91e63;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 0.8em;
+        }
+
+        .languages {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .language-item {
+            background-color: #f8f9fa;
+            padding: 10px 15px;
+            border-radius: 20px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .language-item strong {
+            color: #e91e63;
+        }
+
+        @media print {
+            body {
+                background-color: white;
+            }
+            .cv-container {
+                box-shadow: none;
+                margin: 0;
+                border-radius: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <div class="header">
+            <h1>Maryam Abdi Mohamed</h1>
+            <h2>Mobile & Web Developer</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span>📧</span>
+                    <span>maryam.abdi@example.com</span>
+                </div>
+                <div class="contact-item">
+                    <span>📱</span>
+                    <span>+252 61 123 4567</span>
+                </div>
+                <div class="contact-item">
+                    <span>📍</span>
+                    <span>Muqdisho, Soomaaliya</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="section">
+                <h3 class="section-title">Career Objective</h3>
+                <div class="objective">
+                    Waxaan ahay barnaamij sameeye mobile iyo web (Flutter, React, Node.js, PHP), xiiso u qaba dhisidda mashaariic hal-abuur leh iyo xalal casri ah oo taageera bulshada. Waxaan rabaa inaan ka shaqeeyo mashaariic muhiim ah oo ku saabsan technology.
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Education</h3>
+                <div class="education-item">
+                    <h3>BSc Computer Science</h3>
+                    <h4>Jamhuriya University of Science and Technology</h4>
+                    <p>2021 - 2025 (Expected)</p>
+                    <p>GPA: 3.8/4.0</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Technical Skills</h3>
+                <div class="skills-grid">
+                                         <div class="skill-category">
+                         <h4>Programming Languages</h4>
+                         <ul class="skill-list">
+                             <li>Dart (Flutter)</li>
+                             <li>Python</li>
+                             <li>Java</li>
+                             <li>HTML/CSS</li>
+                         </ul>
+                     </div>
+                     <div class="skill-category">
+                         <h4>Frameworks & Libraries</h4>
+                         <ul class="skill-list">
+                             <li>Flutter</li>
+                             <li>FastAPI</li>
+                             <li>JavaScript</li>
+                             <li>Firebase</li>
+                         </ul>
+                     </div>
+                     <div class="skill-category">
+                         <h4>Technologies & Tools</h4>
+                         <ul class="skill-list">
+                             <li>Git/GitHub</li>
+                             <li>VS Code</li>
+                             <li>Android Studio</li>
+                             <li>Machine Learning</li>
+                         </ul>
+                     </div>
+                    <div class="skill-category">
+                        <h4>Tools & Platforms</h4>
+                        <ul class="skill-list">
+                            <li>Git/GitHub</li>
+                            <li>VS Code</li>
+                            <li>Android Studio</li>
+                            <li>Figma</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+                         <div class="section">
+                 <h3 class="section-title">Projects</h3>
+                 <div class="projects-grid">
+                     <div class="project-card">
+                         <h4>Ladu App Flutter</h4>
+                         <p>Mobile application built with Flutter for food delivery and restaurant management. Features include order tracking, payment integration, and real-time updates.</p>
+                         <div class="project-tech">
+                             <span class="tech-tag">Flutter</span>
+                             <span class="tech-tag">Dart</span>
+                             <span class="tech-tag">Firebase</span>
+                         </div>
+                     </div>
+                     <div class="project-card">
+                         <h4>Somali Translation API</h4>
+                         <p>FastAPI backend for Somali-English translation with machine learning capabilities. Includes RESTful API endpoints and natural language processing.</p>
+                         <div class="project-tech">
+                             <span class="tech-tag">Python</span>
+                             <span class="tech-tag">FastAPI</span>
+                             <span class="tech-tag">NLP</span>
+                         </div>
+                     </div>
+                     <div class="project-card">
+                         <h4>Somali Translation App</h4>
+                         <p>Python-based translation application for Somali language processing. Features include text translation, pronunciation, and offline dictionary.</p>
+                         <div class="project-tech">
+                             <span class="tech-tag">Python</span>
+                             <span class="tech-tag">NLP</span>
+                             <span class="tech-tag">Machine Learning</span>
+                         </div>
+                     </div>
+                     <div class="project-card">
+                         <h4>Bookstore Java</h4>
+                         <p>Java-based bookstore management system with web interface. Features include inventory management, user authentication, and sales tracking.</p>
+                         <div class="project-tech">
+                             <span class="tech-tag">Java</span>
+                             <span class="tech-tag">HTML</span>
+                             <span class="tech-tag">CSS</span>
+                         </div>
+                     </div>
+                     <div class="project-card">
+                         <h4>Frontend Projects</h4>
+                         <p>Collection of frontend web development projects and components. Includes responsive designs, modern UI/UX, and interactive elements.</p>
+                         <div class="project-tech">
+                             <span class="tech-tag">HTML</span>
+                             <span class="tech-tag">CSS</span>
+                             <span class="tech-tag">JavaScript</span>
+                         </div>
+                     </div>
+                 </div>
+             </div>
+
+            <div class="section">
+                <h3 class="section-title">Languages</h3>
+                <div class="languages">
+                    <div class="language-item">
+                        <strong>Somali:</strong> Native
+                    </div>
+                    <div class="language-item">
+                        <strong>English:</strong> Fluent
+                    </div>
+                    <div class="language-item">
+                        <strong>Arabic:</strong> Intermediate
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">Certifications</h3>
+                <div class="education-item">
+                    <h3>Flutter Development Bootcamp</h3>
+                    <h4>Udemy - 2023</h4>
+                </div>
+                <div class="education-item">
+                    <h3>React.js Fundamentals</h3>
+                    <h4>FreeCodeCamp - 2023</h4>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3 class="section-title">References</h3>
+                <p style="text-align: center; font-style: italic; color: #666;">
+                    Available upon request
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
